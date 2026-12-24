@@ -83,4 +83,8 @@ This needs Windows, Git Bash, and Java 21. The scripts look for Java in `~/.grad
 
 The first lines of each script explain its options.
 
+## License
+
+The code, the recordings, and the trained policies are under the [MIT License](LICENSE). The Gradle wrapper in `mod/` has its own license (Apache 2.0).
+
 This is not an official Minecraft product and has no connection to Mojang or Microsoft.
