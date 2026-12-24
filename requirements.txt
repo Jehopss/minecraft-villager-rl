@@ -1,0 +1,10 @@
+# Dites di Python 3.13 dengan stable-baselines3 2.9.2, gymnasium 1.4.0, torch 2.16.0,
+# numpy 2.5.3, pandas 3.0.5, scipy 1.18.1, joblib 1.6.0, matplotlib 3.11.2
+# Juga dites di Python 3.14 dengan numpy 2.5.5 dan pandas 3.1.2 (sisanya sama).
+stable-baselines3>=2.3,<3
+pandas
+joblib
+scipy
+matplotlib
+# Buat ekspor.py: policy ke file ONNX yang dipakai mod Minecraft-nya. Dites dengan onnxscript 0.7.2 dan onnx 1.24.0.
+onnxscript

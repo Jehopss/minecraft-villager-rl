@@ -1,0 +1,7 @@
+skenario,algo,di_atas,sama,di_bawah,selisih,p,p_holm
+dasar,PPO,0,10,0,0.0,1.0,1.0
+dasar,DQN,0,10,0,0.0,1.0,1.0
+dasar,A2C,0,10,0,0.0,1.0,1.0
+lanjutan,PPO,9,1,0,0.2718107,0.00390625,0.005859375
+lanjutan,DQN,10,0,0,0.3128972,0.001953125,0.005859375
+lanjutan,A2C,10,0,0,0.23959239999999996,0.001953125,0.005859375

@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "villagerrl.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["BrainMixin", "VillagerMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

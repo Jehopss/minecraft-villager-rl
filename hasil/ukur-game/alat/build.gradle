@@ -1,0 +1,44 @@
+plugins {
+  id 'net.fabricmc.fabric-loom-remap' version '1.17.21'
+}
+
+version = '1.0.0'
+group = 'villagerrl'
+
+dependencies {
+  minecraft 'com.mojang:minecraft:1.21.11'
+  mappings loom.officialMojangMappings()
+  modImplementation 'net.fabricmc:fabric-loader:0.20.1'
+  modImplementation 'net.fabricmc.fabric-api:fabric-api:0.141.7+1.21.11'
+  implementation include('com.microsoft.onnxruntime:onnxruntime:1.32.0')   // ikut dibungkus di dalam jar mod
+}
+
+loom {
+  runs.configureEach {
+    vmArg '-Xmx2G'   // laptop 16 GB, biar RAM-nya nggak habis
+  }
+}
+
+fabricApi {
+  configureTests {
+    createSourceSet = true
+    modId = 'villagerrl-ukur'
+  }
+}
+
+tasks.withType(JavaCompile).configureEach {
+  options.release = 21
+  options.encoding = 'UTF-8'
+}
+
+def dev = tasks.register('gametestDevJar', Jar) {
+  from sourceSets.gametest.output
+  archiveClassifier = 'gametest-dev'
+}
+tasks.register('ukurJar', net.fabricmc.loom.task.RemapJarTask) {
+  dependsOn dev
+  inputFile = dev.flatMap { it.archiveFile }
+  classpath.from sourceSets.gametest.compileClasspath
+  addNestedDependencies = false
+  archiveClassifier = 'ukur'
+}

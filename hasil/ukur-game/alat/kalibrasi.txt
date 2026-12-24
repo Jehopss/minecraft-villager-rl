@@ -1,0 +1,8 @@
+1 acak 4 2 acak_1
+2 acak 4 2 acak_2
+3 acak 4 2 acak_3
+4 acak 4 2 acak_4
+5 acak 4 2 acak_5
+6 acak 4 2 acak_6
+7 acak 4 2 acak_7
+8 acak 4 2 acak_8

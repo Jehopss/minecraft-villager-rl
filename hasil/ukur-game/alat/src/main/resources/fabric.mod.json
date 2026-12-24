@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "villagerrl",
+  "version": "1.0.0",
+  "name": "Villager RL",
+  "description": "Villager memilih WORK atau HIDE tiap jam memakai policy hasil training reinforcement learning.",
+  "authors": ["Jonathan Hopi Pranata", "Nicky Marcellino Kwan"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["villagerrl.VillagerRL"]
+  },
+  "mixins": ["villagerrl.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

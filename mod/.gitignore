@@ -1,0 +1,4 @@
+# Hasil build dan unduhan game. Jangan diunggah: di .gradle ada salinan Minecraft-nya.
+.gradle/
+build/
+run/

@@ -1,0 +1,1 @@
+patroli:5:2:8;raid:0:2:9;husk:4:2:7;zombi:4:13:9;kepung:20:17:7;zoglin:1:2:6;warden:1:2:6;wither:1:2:5

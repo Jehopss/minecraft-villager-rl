@@ -1,0 +1,4 @@
+{
+  "schemaVersion": 1, "id": "villagerrl-bahaya", "version": "1.0.0", "environment": "*",
+  "entrypoints": {"main": ["villagerrl.UkurBahaya"]}
+}

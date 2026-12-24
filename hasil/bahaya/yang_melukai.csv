@@ -1,0 +1,40 @@
+jenis,apa,kali,mati,sumber,per_pukulan
+blok,cactus,14,0,cactus,1.0
+blok,campfire,42,2,inFire,1.0
+blok,fire,84,4,inFire,1.0
+blok,lava,74,10,"lava, onFire",3.4
+blok,lava_cauldron,48,8,lava,4.0
+blok,magma_block,42,2,hotFloor,1.0
+blok,powder_snow,7,0,freeze,1.0
+blok,soul_campfire,44,4,inFire,2.0
+blok,soul_fire,44,4,inFire,2.0
+blok,sweet_berry_bush,40,1,sweetBerryBush,1.0
+blok,wither_rose,42,2,wither,1.0
+lain,anvil,10,0,anvil:falling_block,18.0
+lain,berdesakan,8,0,cramming,6.0
+lain,creeper,20,10,explosion.player:creeper,28.0
+lain,jatuh-12,10,0,fall,9.0
+lain,jatuh-16,10,0,fall,13.0
+lain,jatuh-20,10,0,fall,17.0
+lain,jatuh-24,20,10,fall,21.0
+lain,jatuh-4,10,0,fall,1.0
+lain,jatuh-8,10,0,fall,5.0
+lain,pasir,720,30,inWall,1.0
+lain,petir,0,0,,0.0
+lain,tenggelam,220,20,drown,2.0
+lain,tnt,20,10,explosion,41.2
+mob,drowned,179,31,"mob:drowned, trident:drowned",5.2
+mob,evoker,548,133,"indirectMagic:evoker, mob:vex",8.7
+mob,goat,3,0,mob:goat,2.0
+mob,hoglin,284,50,"fall, mob:zoglin",5.1
+mob,husk,127,15,mob:husk,3.0
+mob,illusioner,292,43,arrow:illusioner,3.9
+mob,pillager,157,23,arrow:pillager,3.8
+mob,pufferfish,94,5,"magic, mob:pufferfish",1.8
+mob,ravager,526,175,mob:ravager,12.0
+mob,vindicator,389,129,mob:vindicator,13.0
+mob,warden,768,339,"mob:warden, sonic_boom:warden",27.0
+mob,wither,787,69,"explosion.player:wither, fall",2.7
+mob,zoglin,265,35,"mob:zoglin, fall",3.8
+mob,zombie,127,14,mob:zombie,3.0
+mob,zombie_villager,119,13,mob:zombie_villager,3.0

@@ -1,0 +1,1 @@
+{"type": "minecraft:function", "function": "villagerrl-alam:alam", "environment": "minecraft:default", "structure": "fabric-gametest-api-v1:empty", "max_ticks": 10000000, "sky_access": true}

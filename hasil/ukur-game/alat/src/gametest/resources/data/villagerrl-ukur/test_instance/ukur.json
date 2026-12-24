@@ -1,0 +1,1 @@
+{"type": "minecraft:function", "function": "villagerrl-ukur:ukur", "environment": "minecraft:default", "structure": "fabric-gametest-api-v1:empty", "max_ticks": 1000000, "sky_access": true}

@@ -1,0 +1,10 @@
+skenario,kesalahan,PPO,DQN,A2C
+dasar,"ada bahaya, health penuh",0.0,0.0,0.0
+dasar,"health 0,5, malah kerja",0.0,0.0,0.0
+dasar,"health 0,5, malah sembunyi",0.0,0.0,0.0
+dasar,"sehat & aman, malah kerja",0.0,0.0,0.0
+lanjutan,"ada bahaya, health penuh",0.010328864110316315,0.0021211699917671233,0.015963322837239557
+lanjutan,"health 0,5, malah kerja",0.0,0.0,0.0
+lanjutan,"health 0,5, malah sembunyi",0.0,0.0,0.0
+lanjutan,"sehat & aman, malah kerja",0.04155095232640335,0.006054346829137394,0.06335962410767708
+lanjutan,"sehat & aman, malah sembunyi",0.0,0.002618004496189195,0.004775300810162768

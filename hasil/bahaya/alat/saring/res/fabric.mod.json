@@ -1,0 +1,4 @@
+{
+  "schemaVersion": 1, "id": "villagerrl-saring", "version": "1.0.0", "environment": "*",
+  "entrypoints": {"main": ["villagerrl.Saring"]}
+}
